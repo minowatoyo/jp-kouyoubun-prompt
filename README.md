@@ -23,8 +23,8 @@
 
 | ファイル | 文字数 | 向いている環境 |
 |---|---|---|
-| **[PROMPT.md（標準版）](./PROMPT.md)** | 約 10,500 字 | **通常はこちら。** 源内 Web、ChatGPT（GPTs・プロジェクト）、Gemini（Gem）、Claude（Projects）など |
-| **[PROMPT-LITE.md（軽量版）](./PROMPT-LITE.md)** | 約 2,800 字 | 文字数上限（4,000〜5,000 字までなど）が厳しい庁内生成 AI やテンプレート登録欄 |
+| **[PROMPT.md（標準版）](./PROMPT.md)** | 約 11,000 字 | **通常はこちら。** 源内 Web、ChatGPT（GPTs・プロジェクト）、Gemini（Gem）、Claude（Projects）など |
+| **[PROMPT-LITE.md（軽量版）](./PROMPT-LITE.md)** | 約 2,900 字 | 文字数上限（4,000〜5,000 字までなど）が厳しい庁内生成 AI やテンプレート登録欄 |
 
 ---
 
